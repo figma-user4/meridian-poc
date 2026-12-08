@@ -35,6 +35,9 @@
     --success: #17c964;
     --success-strong: #2b7744;
     --warning-strong: #855f2c;
+    --kpi-warning-surface: #fef3c7;
+    --kpi-warning-stroke: #d97706;
+    --kpi-warning-ink: #92400e;
     --danger: #ff383c;
 
     /* Radius: 8px buttons/cards, 12px fields */

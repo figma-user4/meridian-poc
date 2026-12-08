@@ -6,9 +6,35 @@
 
 @import "./theme.css" layer(theme);
 
+@font-face {
+  font-family: "Inter:Medium";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter:Regular";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter:Semi Bold";
+  src: url("https://static.figma.com/font/Inter_1") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
 /* Expose Meridian tokens as Tailwind utilities (bg-sidebar, text-accent-strong, ...) */
 @theme inline {
   --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-inter-regular: "Inter:Regular", var(--font-sans);
+  --font-inter-semibold: "Inter:Semi Bold", var(--font-sans);
 
   --color-sidebar: var(--sidebar);
   --color-sidebar-surface: var(--sidebar-surface);
@@ -33,6 +59,9 @@
 
   --color-success-strong: var(--success-strong);
   --color-warning-strong: var(--warning-strong);
+  --color-kpi-warning-surface: var(--kpi-warning-surface);
+  --color-kpi-warning-stroke: var(--kpi-warning-stroke);
+  --color-kpi-warning-ink: var(--kpi-warning-ink);
 }
 
 @layer base {

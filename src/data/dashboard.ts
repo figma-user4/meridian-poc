@@ -5,13 +5,13 @@ export interface Kpi {
   change: string;
   comparison: string;
   /** Show the trend arrow before the change value. */
-  trend?: "up";
+  trend?: "up" | "down";
 }
 
 export const kpis: Kpi[] = [
   { id: "deposits", label: "Total deposits", value: "$248.6M", change: "8.2%", comparison: "vs. previous month", trend: "up" },
   { id: "loans", label: "Loan portfolio", value: "$182.4M", change: "5.4%", comparison: "vs. previous month", trend: "up" },
-  { id: "nii", label: "Net interest income", value: "$2.84M", change: "6.7%", comparison: "vs. previous month", trend: "up" },
+  { id: "nii", label: "Net interest income", value: "$2.84M", change: "−3.5%", comparison: "vs. last month", trend: "down" },
   { id: "accounts", label: "Active client accounts", value: "12,486", change: "+324 accounts", comparison: "this month" },
 ];
 
