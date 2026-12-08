@@ -9,6 +9,7 @@ import { SectionTabs } from "../components/SectionTabs";
 import { kpis } from "../data/dashboard";
 import { AttentionQueueCard } from "../features/dashboard/AttentionQueueCard";
 import { BalanceTrendCard } from "../features/dashboard/BalanceTrendCard";
+import { DashboardCalendar } from "../features/dashboard/DashboardCalendar";
 import { KpiCard } from "../features/dashboard/KpiCard";
 import { MembersTable } from "../features/dashboard/MembersTable";
 import { PortfolioCompositionCard } from "../features/dashboard/PortfolioCompositionCard";
@@ -83,7 +84,10 @@ export function FinancialOverviewPage() {
 
       <section className="grid items-start gap-6 xl:grid-cols-[minmax(0,1fr)_385px]">
         <MembersTable />
-        <AttentionQueueCard />
+        <div className="flex min-w-0 flex-col gap-6">
+          <AttentionQueueCard />
+          <DashboardCalendar />
+        </div>
       </section>
 
       <footer className="flex flex-wrap justify-between gap-2 text-xs leading-5 text-muted">

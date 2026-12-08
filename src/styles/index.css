@@ -33,6 +33,7 @@
 /* Expose Meridian tokens as Tailwind utilities (bg-sidebar, text-accent-strong, ...) */
 @theme inline {
   --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-inter-medium: "Inter:Medium", var(--font-sans);
   --font-inter-regular: "Inter:Regular", var(--font-sans);
   --font-inter-semibold: "Inter:Semi Bold", var(--font-sans);
 
